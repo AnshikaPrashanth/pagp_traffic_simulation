@@ -1,0 +1,16 @@
+TestName,Threads,Policy,Vehicles,TimeMs,Speedup,Efficiency,ThroughputVPS,LoadImbalance,Notes
+Thread Scalability,1,SEQUENTIAL,2000,396.261,1,1,75707.6,0,Sequential reference
+Thread Scalability,1,STATIC,2000,325.108,1.21886,1.21886,92277.1,0,OpenMP one-thread
+Thread Scalability,2,STATIC,2000,194.906,2.03308,1.01654,153920,0.00400675,OpenMP multithreaded
+Thread Scalability,4,STATIC,2000,80.3966,4.92883,1.23221,373150,0.0165703,OpenMP multithreaded
+Thread Scalability,8,STATIC,2000,57.9122,6.84245,0.855306,518026,0.0589926,OpenMP multithreaded
+Thread Scalability,12,STATIC,2000,52.0894,7.60733,0.633944,575933,0.114735,OpenMP multithreaded
+Scheduling Policy,8,STATIC,2500,178.455,1,0.125,210137,0.0577671,OpenMP Built-in
+Scheduling Policy,8,DYNAMIC,2500,173.64,1.02773,0.128466,215964,0.0381222,OpenMP Built-in
+Scheduling Policy,8,GUIDED,2500,191.632,0.931237,0.116405,195687,0.0300413,OpenMP Built-in
+Scheduling Policy,8,CONGESTION_ADAPTIVE,2500,247.466,0.721128,0.090141,151536,0.999203,Workload-Partitioned
+SIMD Physics Kernel,1,SCALAR,40000,1.37194,1,1,2.91558e+07,0,Standard Scalar Loop
+SIMD Physics Kernel,1,AVX2_SIMD,40000,0.32712,4.194,4.194,1.22279e+08,0,AVX2 256-bit; max scalar error=0.000000; validation=PASS
+Spatial Indexing,1,SPATIAL_HASH,250,0.0511,0.962818,0.962818,1.95695e+06,0,Speedup vs Naive O(N^2)
+Spatial Indexing,1,SPATIAL_HASH,1000,0.0731,2.34747,2.34747,1.36799e+06,0,Speedup vs Naive O(N^2)
+Spatial Indexing,1,SPATIAL_HASH,2500,0.1079,3.86191,3.86191,926784,0,Speedup vs Naive O(N^2)

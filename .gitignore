@@ -1,0 +1,45 @@
+# Personal notes
+docs/
+*.sh
+
+# Build outputs
+build/
+build_tests/
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+.env
+.env.*
+!.env.example
+!**/.env.example
+__pycache__/
+**/__pycache__/
+*.py[cod]
+test_benchmark_export.csv
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Executables
+traffic_simulation
+traffic_simulation_tests
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docs build outputs
+docs/*.pdf
+docs/*.html

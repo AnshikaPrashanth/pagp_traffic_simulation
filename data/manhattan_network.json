@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "Manhattan Urban Network",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Broadway Arterial", "lanes": 3, "speed_limit": 13.89, "oneway": false },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9870, 40.7570],
+          [-73.9860, 40.7580],
+          [-73.9850, 40.7590],
+          [-73.9835, 40.7605]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "7th Avenue", "lanes": 4, "speed_limit": 13.89, "oneway": true },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9880, 40.7550],
+          [-73.9865, 40.7580],
+          [-73.9850, 40.7610]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "6th Avenue", "lanes": 4, "speed_limit": 13.89, "oneway": false },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9840, 40.7550],
+          [-73.9830, 40.7580],
+          [-73.9815, 40.7610]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "West 42nd Street", "lanes": 3, "speed_limit": 11.11, "oneway": false },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9920, 40.7575],
+          [-73.9865, 40.7580],
+          [-73.9830, 40.7580],
+          [-73.9780, 40.7585]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "West 34th Street", "lanes": 3, "speed_limit": 11.11, "oneway": false },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9930, 40.7510],
+          [-73.9870, 40.7515],
+          [-73.9835, 40.7515],
+          [-73.9790, 40.7520]
+        ]
+      }
+    }
+  ]
+}
